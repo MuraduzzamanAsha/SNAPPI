@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "SNAPPI GitHub Studio",
+  "description": "Research paper analysis, GitHub repository blueprint, dataset explorer, ML benchmark dashboard, and customizable README.md generator for SNAPPI.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
